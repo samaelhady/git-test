@@ -1,1 +1,1 @@
-﻿const title = "Sale Ends Friday";
+﻿const title = "Big Summer Sale";
